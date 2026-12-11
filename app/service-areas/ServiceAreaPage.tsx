@@ -18,7 +18,7 @@ export function serviceAreaMetadata(area: ServiceArea): Metadata {
       url: `/service-areas/${area.slug}`,
       title: area.title,
       description: area.description,
-      images: [{ url: area.ogImage, width: 1200, height: 630, alt: area.heroAlt }],
+      images: [{ url: area.ogImage, width: 1080, height: 1080, alt: businessName }],
     },
     twitter: {
       card: "summary_large_image",

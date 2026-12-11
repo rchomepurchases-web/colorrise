@@ -19,25 +19,15 @@ export const metadata: Metadata = {
     url: "/free-estimate",
     title,
     description: socialDescription,
-    images: [{ url: "/free-estimate-og.jpg", width: 1200, height: 630, alt: "Free written painting estimate from Color Rise Coatings" }],
+    images: [{ url: "/Logo - Colorrise - Trans (1080 x 1080 px).png", width: 1080, height: 1080, alt: businessName }],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description: socialDescription,
-    images: ["/free-estimate-og.jpg"],
+    images: ["/Logo - Colorrise - Trans (1080 x 1080 px).png"],
   },
 };
-
-const photos = [
-  ["wide", "/photos/exterior-siding-and-fascia.jpg", "Freshly painted light exterior wall and dark fascia", "Exterior: painted wall and fascia"],
-  ["", "/photos/white-upper-cabinets.jpg", "White painted upper kitchen cabinets with recessed-panel doors", "Cabinets: white uppers"],
-  ["", "/photos/interior-door-gray-floor.jpg", "Interior room with freshly painted light green walls, a white door and gray wood-look flooring", "Interior: walls and door"],
-  ["", "/photos/slat-accent-wall.jpg", "Wood slat accent wall finished in a warm brown tone", "Slat accent wall"],
-  ["", "/photos/interior-two-windows-gray-floor.jpg", "Interior room with light painted walls and two windows", "Interior: walls and windows"],
-  ["", "/photos/exterior-white-block-wall.jpg", "Freshly painted light exterior wall with dark fascia", "Exterior: painted wall"],
-  ["", "/photos/interior-window-gray-floor.jpg", "Interior corner with light painted walls, a window and white baseboards", "Interior: walls and trim"],
-] as const;
 
 const services = [
   ["/services/interior-painting", "Interior painting", "Walls, ceilings, trim, doors and accent walls."],
@@ -99,7 +89,7 @@ export default async function FreeEstimatePage({ searchParams }: { searchParams:
 
   return (
     <div className="lp">
-      <link rel="preload" as="image" href="/photos/exterior-siding-and-fascia.jpg" />
+      <link rel="preload" as="image" href="/callum-hill-jo4CWjIw4Wc-unsplash.jpg" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(schema) }} />
       <header className="top">
         <Link className="logo" href="/" aria-label={`${businessName} home`}><img src="/logo-trim.png" alt={businessName} width={999} height={626} /></Link>
@@ -120,7 +110,7 @@ export default async function FreeEstimatePage({ searchParams }: { searchParams:
                 <p className="hero-note"><b>Free written estimates</b> across the Phoenix metro</p>
               </div>
               <figure className="hero-card">
-                <img src="/photos/exterior-white-block-wall.jpg" alt="Freshly painted light exterior wall with dark fascia, with a window masked for painting" width={720} height={960} />
+                <img src="/exterior.png" alt="Modern white house exterior" width={1200} height={800} />
               </figure>
             </div>
           </section>
@@ -141,17 +131,6 @@ export default async function FreeEstimatePage({ searchParams }: { searchParams:
             <div className="step"><span className="num">01</span><h3>Tell us about your project</h3><p>Call or text {businessPhoneDisplay}, or send the short form. Photos are optional and help us understand the job.</p></div>
             <div className="step"><span className="num">02</span><h3>We visit and write it up</h3><p>We look at the surfaces and the prep they need, then give you a clear written estimate that shows what&apos;s included.</p></div>
             <div className="step"><span className="num">03</span><h3>We prep, then paint</h3><p>Cleaning, repairs, caulking and masking come first. Exterior repaints get two finish coats, and we walk the finished work with you.</p></div>
-          </div>
-        </section>
-
-        <section className="section alt" id="work">
-          <p className="eyebrow">Our work</p>
-          <h2>Recent <em>projects.</em></h2>
-          <p className="sub">Real photos from Color Rise Coatings jobs.</p>
-          <div className="gallery">
-            {photos.map(([wide, src, alt, caption]) => (
-              <figure className={wide} key={src}><img src={src} alt={alt} /><figcaption>{caption}</figcaption></figure>
-            ))}
           </div>
         </section>
 
