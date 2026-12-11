@@ -4,7 +4,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "./mobile-fixes.css";
 import "./mobile-hero-v2.css";
-import { businessName, siteUrl } from "./seo";
+import "./site-extras.css";
+import { businessJsonLd, businessName, safeJsonLd, siteUrl } from "./seo";
 import ConversionTracking from "./ConversionTracking";
 import LeadAttributionCapture from "./LeadAttributionCapture";
 import { googleTagManagerId } from "./tracking";
@@ -18,13 +19,11 @@ export const metadata: Metadata = {
     default: "Painting Contractor in Phoenix, AZ | Color Rise Coatings",
     template: "%s | Color Rise Coatings",
   },
-  description: "Professional interior and exterior painting, cabinet refinishing, commercial painting, and epoxy floor coatings serving Phoenix and communities across Arizona.",
+  description: "Licensed Phoenix-area painting contractor (ROC #368973). Interior and exterior painting, cabinets, garage floors. Free written estimates.",
   applicationName: businessName,
   keywords: [
     "Arizona painting contractor",
     "Phoenix painters",
-    "Tucson painters",
-    "Prescott painters",
     "interior painting",
     "exterior painting",
     "cabinet refinishing",
@@ -40,14 +39,14 @@ export const metadata: Metadata = {
     url: siteUrl,
     siteName: businessName,
     title: "Painting Contractor in Phoenix, AZ | Color Rise Coatings",
-    description: "Interior and exterior painting, cabinet refinishing, commercial painting, and epoxy floor coatings serving Phoenix and communities across Arizona.",
-    images: [{ url: "/Logo - Colorrise - Trans (1080 x 1080 px).png", width: 1080, height: 1080, alt: businessName }],
+    description: "Licensed Phoenix-area painting contractor (ROC #368973). Interior and exterior painting, cabinets, garage floors. Free written estimates.",
+    images: [{ url: "/photos/og-exterior.jpg", width: 1200, height: 630, alt: "Freshly painted light exterior wall and dark fascia" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Painting Contractor in Phoenix, AZ | Color Rise Coatings",
-    description: "Interior and exterior painting, cabinet refinishing, commercial painting, and epoxy floor coatings serving Phoenix and communities across Arizona.",
-    images: ["/Logo - Colorrise - Trans (1080 x 1080 px).png"],
+    description: "Licensed Phoenix-area painting contractor (ROC #368973). Interior and exterior painting, cabinets, garage floors. Free written estimates.",
+    images: ["/photos/og-exterior.jpg"],
   },
   robots: { index: true, follow: true },
   verification: { google: process.env.GOOGLE_SITE_VERIFICATION },
@@ -67,6 +66,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             style={{ display: "none", visibility: "hidden" }}
           />
         </noscript>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(businessJsonLd()) }} />
         <ConversionTracking />
         <Suspense fallback={null}><LeadAttributionCapture /></Suspense>
         {children}

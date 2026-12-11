@@ -1,21 +1,43 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import LeadForm from "../LeadForm";
+import SiteFooter from "../SiteFooter";
 import { businessName, safeJsonLd, siteUrl } from "../seo";
 import { featuredServiceAreas } from "./data";
 
+const title = "Painting Service Areas | Phoenix Metro | Color Rise";
+const description = "Color Rise Coatings paints homes across the Phoenix metro: Phoenix, Paradise Valley, Scottsdale, Arcadia, Ahwatukee, Tempe, Chandler, Gilbert, Mesa.";
+
 export const metadata: Metadata = {
-  title: "Painting Service Areas | Phoenix Metro",
-  description: "Color Rise Coatings serves homeowners across the Phoenix metro with interior painting, exterior painting, cabinet refinishing, and epoxy floor coatings.",
+  title: { absolute: title },
+  description,
   alternates: { canonical: "/service-areas" },
+  openGraph: {
+    type: "website",
+    url: "/service-areas",
+    title,
+    description,
+    images: [{ url: "/photos/og-exterior.jpg", width: 1200, height: 630, alt: "Freshly painted light exterior wall and dark fascia" }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: ["/photos/og-exterior.jpg"] },
 };
 
+const extraCards = [
+  { slug: "paradise-valley-az", city: "Paradise Valley", description: "Licensed Paradise Valley house painters (ROC #368973). Careful prep, two finish coats on exteriors, and a clear written estimate. Free estimates." },
+  { slug: "arcadia-phoenix-az", city: "Arcadia", description: "House painters for Arcadia homes in Phoenix. Licensed (ROC #368973), careful prep, two finish coats on exteriors, clear written estimates. Free quotes." },
+  { slug: "ahwatukee-az", city: "Ahwatukee", description: "Ahwatukee house painters, licensed (ROC #368973). HOA-ready estimates, careful prep, two finish coats on exteriors. Free written estimates." },
+];
+
+const cardOrder = ["phoenix-az", "paradise-valley-az", "scottsdale-az", "arcadia-phoenix-az", "ahwatukee-az", "tempe-az", "chandler-az", "gilbert-az", "mesa-az", "queen-creek-az"];
+
 export default function ServiceAreasPage() {
+  const cards = [...featuredServiceAreas.map((area) => ({ slug: area.slug, city: area.city, description: area.description })), ...extraCards]
+    .sort((a, b) => cardOrder.indexOf(a.slug) - cardOrder.indexOf(b.slug));
   const schema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Color Rise Coatings service areas",
-    itemListElement: featuredServiceAreas.map((area, index) => ({
+    itemListElement: cards.map((area, index) => ({
       "@type": "ListItem",
       position: index + 1,
       url: `${siteUrl}/service-areas/${area.slug}`,
@@ -33,16 +55,16 @@ export default function ServiceAreasPage() {
 
       <section className="service-hero">
         <div className="service-hero-copy"><p className="eyebrow light">Where we work</p><h1>Painting Services Across<br /><em>the Phoenix Metro.</em></h1><p>Color Rise Coatings provides residential and commercial painting throughout the Valley, with a focus on documented scope, Arizona-aware preparation, professional coatings, clear communication, and dependable project management.</p><div className="hero-actions"><a className="button spectrum" href="#service-estimate">Get a free estimate <span>↗</span></a></div></div>
-        <img src="/callum-hill-jo4CWjIw4Wc-unsplash.jpg" alt="Professional painting services across the Phoenix metro" />
+        <img src="/photos/exterior-siding-and-fascia.jpg" alt="Freshly painted light exterior wall and dark fascia" />
       </section>
 
-      <section className="service-benefits section"><div><p className="eyebrow">Featured service areas</p><h2>Local pages built around<br /><em>the communities we serve.</em></h2></div><div className="benefit-grid">{featuredServiceAreas.map((area, index) => <article key={area.slug}><span>{String(index + 1).padStart(2, "0")}</span><h3><Link href={`/service-areas/${area.slug}`}>{area.city}, AZ →</Link></h3><p>{area.description}</p></article>)}</div></section>
+      <section className="service-benefits section"><div><p className="eyebrow">Featured service areas</p><h2>Local pages built around<br /><em>the communities we serve.</em></h2></div><div className="benefit-grid">{cards.map((area, index) => <article key={area.slug}><span>{String(index + 1).padStart(2, "0")}</span><h3><Link href={`/service-areas/${area.slug}`}>{area.city}, AZ →</Link></h3><p>{area.description}</p></article>)}</div></section>
 
-      <section className="service-process section"><p className="eyebrow light">Additional Phoenix metro coverage</p><h2>Serving homeowners<br /><em>throughout the Valley.</em></h2><ol>{["Paradise Valley", "Ahwatukee", "Peoria", "Glendale", "Goodyear", "Avondale"].map((city, index) => <li key={city}><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{city}</h3><p>These communities are within our broader target coverage. Contact Color Rise with the property address to confirm current scheduling availability.</p></div></li>)}</ol></section>
+      <section className="service-process section"><p className="eyebrow light">Additional Phoenix metro coverage</p><h2>Serving homeowners<br /><em>throughout the Valley.</em></h2><ol>{["Peoria", "Glendale", "Goodyear", "Avondale"].map((city, index) => <li key={city}><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{city}</h3><p>These communities are within our broader target coverage. Contact Color Rise with the property address to confirm current scheduling availability.</p></div></li>)}</ol></section>
 
       <section className="estimate section service-estimate" id="service-estimate"><div className="estimate-art"><p>Ready for a<br /><em>color rise?</em></p></div><div className="estimate-copy"><p className="eyebrow light">Free, no-pressure estimate</p><h2>Tell us about<br />your project.</h2><p>Don’t see your city listed? Send us your project details and we’ll confirm availability.</p><LeadForm /></div></section>
 
-      <footer className="article-footer"><span>Arizona ROC #368973</span><span>© {new Date().getFullYear()} {businessName}</span><span><Link href="/privacy-policy">Privacy Policy</Link> · <Link href="/">Home</Link></span></footer>
+      <SiteFooter contactHref="#service-estimate" />
     </main>
   );
 }

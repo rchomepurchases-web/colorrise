@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { leadEmailConfigured, oneLine, sendLeadEmail } from "../../lead-mail";
 
 const requiredFields = [
   "first_name",
@@ -83,6 +84,20 @@ export async function POST(request: Request) {
 
     if (!response.ok) {
       throw new Error(`Zapier returned ${response.status}`);
+    }
+
+    if (leadEmailConfigured()) {
+      try {
+        const lines = allowedFields
+          .filter((field) => payload[field])
+          .map((field) => `${field}: ${payload[field]}`);
+        await sendLeadEmail({
+          subject: `New website estimate: ${oneLine(`${payload.first_name} ${payload.last_name}`)}, ${oneLine(payload.city)}`,
+          text: ["New lead from the website estimate form", "", ...lines, "", `Submission: ${submissionId}`, `Submitted: ${new Date().toISOString()}`].join("\n"),
+        });
+      } catch (emailError) {
+        console.error("Estimate email failed", { submissionId, error: emailError });
+      }
     }
 
     if (wantsJson(request)) {
