@@ -33,7 +33,7 @@ export function businessJsonLd() {
     name: businessName,
     url: siteUrl,
     logo: `${siteUrl}/Logo - Colorrise - Trans (1080 x 1080 px).png`,
-    image: `${siteUrl}/photos/og-exterior.jpg`,
+    image: `${siteUrl}/callum-hill-jo4CWjIw4Wc-unsplash.jpg`,
     telephone: businessPhone,
     email: businessEmail,
     identifier: {

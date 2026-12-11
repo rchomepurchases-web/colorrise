@@ -14,7 +14,7 @@
 .lp .btn.ghost{background:transparent;color:#fff;border:2px solid #ffffffb3}
 .lp .btn:disabled{opacity:.7;cursor:wait}
 .lp .hero-wrap{padding:8px}
-.lp .hero{min-height:0;margin:0;position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(180deg,#031230f2 0%,#031230e0 60%,#031230c4 100%),url(/photos/exterior-siding-and-fascia.jpg) 60% 40%/cover,linear-gradient(135deg,#0b2654,#0b7c8e);color:#fff}
+.lp .hero{min-height:0;margin:0;position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(180deg,#031230f2 0%,#031230e0 60%,#031230c4 100%),url(/callum-hill-jo4CWjIw4Wc-unsplash.jpg) 60% 40%/cover,linear-gradient(135deg,#0b2654,#0b7c8e);color:#fff}
 .lp .hero:after{content:"";position:absolute;opacity:.7;background:repeating-radial-gradient(circle at 100% 100%,#0000 0 44px,#ffffff1c 45px 47px);width:70%;height:60%;bottom:-25%;right:-10%;pointer-events:none}
 .lp .hero-inner{position:relative;z-index:2;padding:30px 20px 34px}
 .lp .eyebrow{letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px;font-size:12px;font-weight:800}
@@ -136,7 +136,7 @@
   .lp .logo img{height:66px}
   .lp .top-call{padding:15px 20px}
   .lp .hero-wrap{padding:16px}
-  .lp .hero{background:linear-gradient(90deg,#031230f5 0%,#031230d9 48%,#0312308c 100%),url(/photos/exterior-siding-and-fascia.jpg) 50% 45%/cover,linear-gradient(135deg,#0b2654,#0b7c8e)}
+  .lp .hero{background:linear-gradient(90deg,#031230f5 0%,#031230d9 48%,#0312308c 100%),url(/callum-hill-jo4CWjIw4Wc-unsplash.jpg) 50% 45%/cover,linear-gradient(135deg,#0b2654,#0b7c8e)}
   .lp .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:64px 5vw 72px}
   .lp h1{font-size:64px;letter-spacing:-.06em}
   .lp .lede{font-size:20px;max-width:600px}
