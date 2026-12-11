@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SiteFooter from "../SiteFooter";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -20,10 +21,10 @@ export default function PrivacyPolicy() {
           <p>How Color Rise Coatings handles information you share through this website.</p>
         </div>
         <div className="article-body">
-          <p className="article-lead">Last updated: September 9, 2026</p>
+          <p className="article-lead">Last updated: December 11, 2026</p>
 
           <h2>Information we collect</h2>
-          <p>When you request an estimate or contact us, we may collect your name, email address, phone number, project type, project address, timing, and any other information you include in your message.</p>
+          <p>When you request an estimate or callback, we may collect your name, email address, phone number, city, project type, project address, timing, photos you choose to upload, and any other information you include in your message. Callback requests are emailed to Color Rise Coatings so we can respond.</p>
 
           <h2>How we use information</h2>
           <p>We use this information to respond to your request, schedule and provide estimates, communicate about your project, deliver requested services, improve our customer experience, and maintain business records.</p>
@@ -50,7 +51,7 @@ export default function PrivacyPolicy() {
           <p>For privacy questions or requests, contact Color Rise Coatings at <a href="mailto:rc@colorrisecoatings.com">rc@colorrisecoatings.com</a> or <a href="tel:+16029627619">(602) 962-7619</a>.</p>
         </div>
       </article>
-      <footer className="article-footer"><span>Arizona ROC #368973</span><span>© {new Date().getFullYear()} Color Rise Coatings</span><Link href="/">Back to home</Link></footer>
+      <SiteFooter />
     </main>
   );
 }

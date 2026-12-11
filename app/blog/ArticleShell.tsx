@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import SiteFooter from "../SiteFooter";
 import { businessName, safeJsonLd, siteUrl } from "../seo";
 
 type ArticleShellProps = {
@@ -9,10 +10,14 @@ type ArticleShellProps = {
   image: string;
   imageAlt: string;
   path: string;
+  topic?: "interior" | "commercial";
   children: ReactNode;
 };
 
-export function ArticleShell({ title, description, category, image, imageAlt, path, children }: ArticleShellProps) {
+export function ArticleShell({ title, description, category, image, imageAlt, path, topic = "interior", children }: ArticleShellProps) {
+  const closing = topic === "commercial"
+    ? { href: "/services/commercial-painting", label: "commercial painting", lead: "Planning an office repaint?" }
+    : { href: "/services/interior-painting", label: "interior painting", lead: "Planning an interior project?" };
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -38,10 +43,10 @@ export function ArticleShell({ title, description, category, image, imageAlt, pa
       <article>
         <div className="article-hero-copy"><p className="eyebrow">{category}</p><h1>{title}</h1><p>{description}</p></div>
         <img className="article-hero-image" src={image} alt={imageAlt} />
-        <div className="article-body">{children}</div>
+        <div className="article-body">{children}<p className="article-closing">{closing.lead} See our <Link href={closing.href}>{closing.label} process</Link> and the <Link href="/service-areas">areas we serve</Link>.</p></div>
       </article>
       <section className="article-cta"><div><p className="eyebrow light">Bring your vision to life</p><h2>Ready for a color<br /><em>conversation?</em></h2></div><div><p>Color Rise combines detailed preparation, professional coatings, and a sharp eye for color.</p><Link className="button spectrum" href="/#estimate">Get a free estimate <span>↗</span></Link></div></section>
-      <footer className="article-footer"><span>Arizona ROC #368973</span><span>© Color Rise Coatings</span><Link href="/">Back to home</Link></footer>
+      <SiteFooter />
     </main>
   );
 }

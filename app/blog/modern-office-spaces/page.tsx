@@ -9,7 +9,7 @@ export const metadata = createArticleMetadata({
 });
 
 export default function ModernOfficeSpaces() {
-  return <ArticleShell title="Modern office spaces: color that works as hard as you do" description="A modern workplace needs more than stylish furniture. The right office paint colors can support focus, communicate your brand, and help people feel comfortable throughout the workday." category="Commercial painting guide" image="/slidebean-TpGIpUF67po-unsplash.jpg" imageAlt="Modern collaborative office with contemporary paint colors" path="/blog/modern-office-spaces">
+  return <ArticleShell title="Modern office spaces: color that works as hard as you do" description="A modern workplace needs more than stylish furniture. The right office paint colors can support focus, communicate your brand, and help people feel comfortable throughout the workday." category="Commercial painting guide" image="/slidebean-TpGIpUF67po-unsplash.jpg" imageAlt="Modern collaborative office with contemporary paint colors" path="/blog/modern-office-spaces" topic="commercial">
     <p className="article-lead">Office design has changed. Today’s best workspaces balance collaboration, concentration, flexibility, and a strong sense of identity. Paint is one of the most efficient ways to create that balance because it shapes how a room feels before a single desk or screen is added.</p>
     <h2>Start with the way each space is used</h2>
     <p>A productive office color plan begins with function. Quiet work areas benefit from calm, low-saturation colors such as soft blue, misty green, warm gray, or muted clay. These colors add character without demanding attention. Collaborative zones can carry more energy through richer accents, brighter neutrals, or a confident brand color.</p>
