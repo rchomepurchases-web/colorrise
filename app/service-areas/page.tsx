@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     url: "/service-areas",
     title,
     description,
-    images: [{ url: "/photos/og-exterior.jpg", width: 1200, height: 630, alt: "Freshly painted light exterior wall and dark fascia" }],
+    images: [{ url: "/Logo - Colorrise - Trans (1080 x 1080 px).png", width: 1080, height: 1080, alt: "Color Rise Coatings" }],
   },
-  twitter: { card: "summary_large_image", title, description, images: ["/photos/og-exterior.jpg"] },
+  twitter: { card: "summary_large_image", title, description, images: ["/Logo - Colorrise - Trans (1080 x 1080 px).png"] },
 };
 
 const extraCards = [
@@ -55,7 +55,7 @@ export default function ServiceAreasPage() {
 
       <section className="service-hero">
         <div className="service-hero-copy"><p className="eyebrow light">Where we work</p><h1>Painting Services Across<br /><em>the Phoenix Metro.</em></h1><p>Color Rise Coatings provides residential and commercial painting throughout the Valley, with a focus on documented scope, Arizona-aware preparation, professional coatings, clear communication, and dependable project management.</p><div className="hero-actions"><a className="button spectrum" href="#service-estimate">Get a free estimate <span>↗</span></a></div></div>
-        <img src="/photos/exterior-siding-and-fascia.jpg" alt="Freshly painted light exterior wall and dark fascia" />
+        <img src="/callum-hill-jo4CWjIw4Wc-unsplash.jpg" alt="Paint roller resting in a tray of white paint" />
       </section>
 
       <section className="service-benefits section"><div><p className="eyebrow">Featured service areas</p><h2>Local pages built around<br /><em>the communities we serve.</em></h2></div><div className="benefit-grid">{cards.map((area, index) => <article key={area.slug}><span>{String(index + 1).padStart(2, "0")}</span><h3><Link href={`/service-areas/${area.slug}`}>{area.city}, AZ →</Link></h3><p>{area.description}</p></article>)}</div></section>

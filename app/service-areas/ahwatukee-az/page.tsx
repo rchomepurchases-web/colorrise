@@ -6,14 +6,16 @@ import { siteUrl } from "../../seo";
 const title = "Ahwatukee House Painters | Color Rise Coatings";
 const description = "Ahwatukee house painters, licensed (ROC #368973). HOA-ready estimates, careful prep, two finish coats on exteriors. Free written estimates.";
 const path = "/service-areas/ahwatukee-az";
-const heroAlt = "Freshly painted light exterior wall and dark fascia";
+const heroAlt = "Paint roller resting in a tray of white paint";
+const heroImage = "/callum-hill-jo4CWjIw4Wc-unsplash.jpg";
+const shareImage = "/Logo - Colorrise - Trans (1080 x 1080 px).png";
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: path },
-  openGraph: { type: "website", url: path, title, description, images: [{ url: "/photos/og-exterior.jpg", width: 1200, height: 630, alt: heroAlt }] },
-  twitter: { card: "summary_large_image", title, description, images: ["/photos/og-exterior.jpg"] },
+  openGraph: { type: "website", url: path, title, description, images: [{ url: shareImage, width: 1080, height: 1080, alt: "Color Rise Coatings" }] },
+  twitter: { card: "summary_large_image", title, description, images: [shareImage] },
 };
 
 const faq = [
@@ -55,7 +57,7 @@ export default function AhwatukeePage() {
       city="Ahwatukee"
       h1="Ahwatukee House Painters for HOA Neighborhoods and Two-Story Stucco"
       lede="Ahwatukee sits at the foot of South Mountain, in the 85044, 85045 and 85048 ZIP codes. It is a village of Phoenix, with its own feel: planned neighborhoods, desert landscaping, and a lot of stucco homes with tile roofs."
-      heroImage="/photos/exterior-siding-and-fascia.jpg"
+      heroImage={heroImage}
       heroAlt={heroAlt}
       crumbs={[{ name: "Home", href: "/" }, { name: "Service Areas", href: "/service-areas" }, { name: "Phoenix", href: "/service-areas/phoenix-az" }, { name: "Ahwatukee", href: path }]}
       jsonLd={jsonLd}

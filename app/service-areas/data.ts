@@ -19,7 +19,7 @@ export const serviceAreas: Record<string, ServiceArea> = {
   phoenix: {
     slug: "phoenix-az", city: "Phoenix", title: "Phoenix House Painters: Stucco & Exterior | Color Rise",
     description: "Licensed Phoenix house painters (ROC #368973). Stucco repaints with real prep, two finish coats, and a clear written estimate. Free estimates.",
-    heroImage: "/photos/exterior-siding-and-fascia.jpg", heroAlt: "Freshly painted light exterior wall and dark fascia", ogImage: "/photos/og-exterior.jpg",
+    heroImage: "/callum-hill-jo4CWjIw4Wc-unsplash.jpg", heroAlt: "Paint roller resting in a tray of white paint", ogImage: "/Logo - Colorrise - Trans (1080 x 1080 px).png",
     intro: "Color Rise Coatings serves Phoenix homeowners and property managers with a documented painting process built around surface preparation, clear scope, professional coatings, project communication, and final quality review.",
     localContext: "Phoenix properties range from older block and stucco homes to newer master-planned communities and high-end remodels. Intense sun exposure, heat, dust, monsoon weather, HOA requirements, and varied substrates make inspection and coating selection especially important.",
     neighborhoods: [{ name: "Arcadia", href: "/service-areas/arcadia-phoenix-az" }, { name: "Biltmore" }, { name: "Ahwatukee", href: "/service-areas/ahwatukee-az" }, { name: "North Phoenix" }, { name: "Central Phoenix" }, { name: "Desert Ridge" }],
@@ -29,7 +29,7 @@ export const serviceAreas: Record<string, ServiceArea> = {
   scottsdale: {
     slug: "scottsdale-az", city: "Scottsdale", title: "Scottsdale House Painters | Color Rise Coatings",
     description: "Scottsdale interior and exterior painting from a licensed contractor (ROC #368973). Detailed prep, HOA-ready estimates, two exterior finish coats.",
-    heroImage: "/photos/exterior-white-block-wall.jpg", heroAlt: "Freshly painted light exterior wall with dark fascia", ogImage: "/photos/og-exterior-wall.jpg",
+    heroImage: "/callum-hill-jo4CWjIw4Wc-unsplash.jpg", heroAlt: "Paint roller resting in a tray of white paint", ogImage: "/Logo - Colorrise - Trans (1080 x 1080 px).png",
     intro: "Scottsdale projects often demand a high level of finish, careful property protection, clear communication, and coating systems selected for severe Arizona sun exposure. Color Rise brings a documented process from estimate through final walkthrough.",
     localContext: "From established neighborhoods to custom and luxury properties, Scottsdale includes stucco exteriors, detailed trim, masonry, metal features, large interiors, and HOA-controlled communities. Scope clarity and protection of landscaping, hardscape, fixtures, and finished surfaces are central to the plan.",
     neighborhoods: ["North Scottsdale", "McCormick Ranch", "Gainey Ranch", "Old Town Scottsdale", "DC Ranch", "McDowell Mountain Ranch"].map((name) => ({ name })),
@@ -39,7 +39,7 @@ export const serviceAreas: Record<string, ServiceArea> = {
   chandler: {
     slug: "chandler-az", city: "Chandler", title: "Chandler House Painters | Color Rise Coatings",
     description: "Chandler house painters (ROC #368973) for HOA neighborhoods and stucco homes. Careful prep, two exterior finish coats, written estimates. Free quotes.",
-    heroImage: "/photos/exterior-siding-and-fascia.jpg", heroAlt: "Freshly painted light exterior wall and dark fascia", ogImage: "/photos/og-exterior.jpg",
+    heroImage: "/callum-hill-jo4CWjIw4Wc-unsplash.jpg", heroAlt: "Paint roller resting in a tray of white paint", ogImage: "/Logo - Colorrise - Trans (1080 x 1080 px).png",
     intro: "Color Rise Coatings serves Chandler with residential and commercial painting built around a clear written scope, Arizona-aware preparation, professional coating systems, and consistent project communication.",
     localContext: "Chandler includes established homes, newer communities, HOA-controlled neighborhoods, and commercial properties. Exterior sun exposure, stucco and trim condition, approved color palettes, and protection of landscaping and hardscape all affect how a repaint should be scoped.",
     neighborhoods: ["Ocotillo", "Fulton Ranch", "Downtown Chandler", "Sun Groves", "Cooper Commons", "Chandler Heights"].map((name) => ({ name })),
@@ -49,7 +49,7 @@ export const serviceAreas: Record<string, ServiceArea> = {
   gilbert: {
     slug: "gilbert-az", city: "Gilbert", title: "Gilbert House Painters | Color Rise Coatings",
     description: "Gilbert painting contractor (ROC #368973) for HOA communities and newer stucco homes. Careful prep, two exterior finish coats, free written estimates.",
-    heroImage: "/photos/exterior-white-block-wall.jpg", heroAlt: "Freshly painted light exterior wall with dark fascia", ogImage: "/photos/og-exterior-wall.jpg",
+    heroImage: "/callum-hill-jo4CWjIw4Wc-unsplash.jpg", heroAlt: "Paint roller resting in a tray of white paint", ogImage: "/Logo - Colorrise - Trans (1080 x 1080 px).png",
     intro: "Color Rise Coatings provides Gilbert homeowners with professional painting built around preparation, clear proposals, professional coatings, project communication, and a final quality walkthrough.",
     localContext: "Gilbert has a large concentration of stucco homes, master-planned communities, HOA color requirements, busy family interiors, and garages where durable floor coatings are popular. We build the project around the actual property rather than a generic paint package.",
     neighborhoods: ["Agritopia", "Power Ranch", "Val Vista Lakes", "Seville", "Morrison Ranch", "The Islands"].map((name) => ({ name })),
@@ -59,7 +59,7 @@ export const serviceAreas: Record<string, ServiceArea> = {
   mesa: {
     slug: "mesa-az", city: "Mesa", title: "Mesa House Painters | Color Rise Coatings",
     description: "Mesa house painters (ROC #368973). Stucco and block-wall repaints, interiors, cabinets and garage floors. Free written estimates.",
-    heroImage: "/photos/exterior-siding-and-fascia.jpg", heroAlt: "Freshly painted light exterior wall and dark fascia", ogImage: "/photos/og-exterior.jpg",
+    heroImage: "/callum-hill-jo4CWjIw4Wc-unsplash.jpg", heroAlt: "Paint roller resting in a tray of white paint", ogImage: "/Logo - Colorrise - Trans (1080 x 1080 px).png",
     intro: "Color Rise Coatings serves Mesa properties with detailed scopes, substrate-specific preparation, professional coating systems, and project communication designed to make the repaint process predictable.",
     localContext: "Mesa has everything from older block and stucco construction to large master-planned communities. Strong UV, heat, dust, monsoon exposure, masonry surfaces, HOA requirements, and varied previous coatings make surface diagnosis important before painting.",
     neighborhoods: ["Dobson Ranch", "Las Sendas", "Red Mountain Ranch", "Eastmark", "Alta Mesa", "Mountain Bridge"].map((name) => ({ name })),
@@ -69,7 +69,7 @@ export const serviceAreas: Record<string, ServiceArea> = {
   tempe: {
     slug: "tempe-az", city: "Tempe", title: "Tempe House Painters | Color Rise Coatings",
     description: "Tempe painters for owner-occupied homes and rentals (ROC #368973). Careful prep, written estimates, two exterior finish coats. Free quotes.",
-    heroImage: "/photos/exterior-white-block-wall.jpg", heroAlt: "Freshly painted light exterior wall with dark fascia", ogImage: "/photos/og-exterior-wall.jpg",
+    heroImage: "/callum-hill-jo4CWjIw4Wc-unsplash.jpg", heroAlt: "Paint roller resting in a tray of white paint", ogImage: "/Logo - Colorrise - Trans (1080 x 1080 px).png",
     intro: "Color Rise Coatings serves Tempe homes, rentals, and commercial properties with clear scopes, professional preparation, coating systems matched to the surface, and accountable project communication.",
     localContext: "Tempe includes older homes, remodels, rental properties, multifamily buildings, and commercial spaces. Existing repairs, previous coatings, tenant or occupant scheduling, and intense Arizona exposure can all affect the right painting plan.",
     neighborhoods: ["South Tempe", "Warner Ranch", "The Lakes", "Broadmor", "Daley Park", "Tempe Gardens"].map((name) => ({ name })),
@@ -79,7 +79,7 @@ export const serviceAreas: Record<string, ServiceArea> = {
   queenCreek: {
     slug: "queen-creek-az", city: "Queen Creek", title: "Queen Creek House Painters | Color Rise Coatings",
     description: "Queen Creek house painters (ROC #368973) for newer HOA communities. Detailed prep, two exterior finish coats, free written estimates.",
-    heroImage: "/photos/exterior-siding-and-fascia.jpg", heroAlt: "Freshly painted light exterior wall and dark fascia", ogImage: "/photos/og-exterior.jpg",
+    heroImage: "/callum-hill-jo4CWjIw4Wc-unsplash.jpg", heroAlt: "Paint roller resting in a tray of white paint", ogImage: "/Logo - Colorrise - Trans (1080 x 1080 px).png",
     intro: "Color Rise Coatings serves Queen Creek homeowners with a structured painting process built around clear scope, preparation, professional coatings, and consistent communication.",
     localContext: "Queen Creek combines newer master-planned communities, larger homes, HOA-controlled color schemes, and properties with significant sun exposure. Even newer homes can show early fading, settlement-related cosmetic cracking, or builder-grade finish wear that should be evaluated before repainting.",
     neighborhoods: ["Ironwood Crossing", "Montelena", "Hastings Farms", "Queen Creek Station", "Sossaman Estates"].map((name) => ({ name })),

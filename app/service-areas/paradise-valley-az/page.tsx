@@ -6,14 +6,16 @@ import { siteUrl } from "../../seo";
 const title = "Paradise Valley House Painters | Color Rise Coatings";
 const description = "Licensed Paradise Valley house painters (ROC #368973). Careful prep, two finish coats on exteriors, and a clear written estimate. Free estimates.";
 const path = "/service-areas/paradise-valley-az";
-const heroAlt = "Freshly painted light exterior wall with dark fascia";
+const heroAlt = "Paint roller resting in a tray of white paint";
+const heroImage = "/callum-hill-jo4CWjIw4Wc-unsplash.jpg";
+const shareImage = "/Logo - Colorrise - Trans (1080 x 1080 px).png";
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: path },
-  openGraph: { type: "website", url: path, title, description, images: [{ url: "/photos/og-exterior-wall.jpg", width: 1200, height: 630, alt: heroAlt }] },
-  twitter: { card: "summary_large_image", title, description, images: ["/photos/og-exterior-wall.jpg"] },
+  openGraph: { type: "website", url: path, title, description, images: [{ url: shareImage, width: 1080, height: 1080, alt: "Color Rise Coatings" }] },
+  twitter: { card: "summary_large_image", title, description, images: [shareImage] },
 };
 
 const faq = [
@@ -54,7 +56,7 @@ export default function ParadiseValleyPage() {
       city="Paradise Valley"
       h1="Paradise Valley House Painters Who Start With the Prep"
       lede="Paradise Valley homes come with big lots, long walls, deep eaves and a lot of sun. A repaint here means more surface to prepare and more to protect than a typical subdivision house."
-      heroImage="/photos/exterior-white-block-wall.jpg"
+      heroImage={heroImage}
       heroAlt={heroAlt}
       crumbs={[{ name: "Home", href: "/" }, { name: "Service Areas", href: "/service-areas" }, { name: "Paradise Valley", href: path }]}
       jsonLd={jsonLd}
