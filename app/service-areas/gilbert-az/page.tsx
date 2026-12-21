@@ -91,7 +91,7 @@ export default function GilbertPage() {
       <p>Every Gilbert project starts with a written estimate. That estimate is meant to show the included surfaces, the prep, the finish coats, and any HOA color notes, so you can see what is in the job before anyone starts painting. If you want block walls, gates, fascia, or doors priced separately, ask us to list them as their own line items.</p>
       <h2>Licensed, with a clear paper trail</h2>
       <p>Arizona ROC #368973. Licensed, bonded and insured.</p>
-      <p>Nearby, we also serve <Link href="/service-areas/chandler-az">Chandler</Link>, <Link href="/service-areas/mesa-az">Mesa</Link>, and <Link href="/service-areas/queen-creek-az">Queen Creek</Link>. For citywide coverage, see <Link href="/service-areas/phoenix-az">house painters in Phoenix</Link>, or browse <Link href="/service-areas">all service areas</Link>.</p>
+      <p>Nearby, we also serve <Link href="/service-areas/chandler-az">Chandler</Link>, <Link href="/service-areas/mesa-az">Mesa</Link>, and <Link href="/service-areas/queen-creek-az">Queen Creek</Link>. For citywide coverage, see <Link href="/service-areas/phoenix-az">house painters in Phoenix</Link>. Phoenix neighborhoods such as Arcadia are covered on the <Link href="/service-areas/arcadia-phoenix-az">Arcadia house painters</Link> page. You can also browse <Link href="/service-areas">all service areas</Link>.</p>
       <h2>Ready for a Gilbert estimate?</h2>
       <p><a href="#service-estimate">Request your free estimate</a> or call <a href="tel:+16029627619">(602) 962-7619</a>. Tell us about the house, the colors you are considering, and your HOA, and we will send a written estimate.</p>
     </CityArticle>

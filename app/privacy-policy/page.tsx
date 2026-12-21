@@ -5,6 +5,12 @@ import SiteFooter from "../SiteFooter";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "Learn how Color Rise Coatings collects, uses, and protects information submitted through our website.",
+  alternates: { canonical: "/privacy-policy" },
+  openGraph: {
+    url: "/privacy-policy",
+    title: "Privacy Policy",
+    description: "Learn how Color Rise Coatings collects, uses, and protects information submitted through our website.",
+  },
 };
 
 export default function PrivacyPolicy() {

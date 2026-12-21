@@ -42,6 +42,7 @@ export function businessJsonLd() {
       value: "ROC #368973",
     },
     sameAs: [facebookUrl, googleProfileUrl],
+    hasMap: googleProfileUrl,
     areaServed: [
       { "@type": "City", name: "Phoenix", containedInPlace: { "@type": "State", name: "Arizona" } },
       { "@type": "City", name: "Paradise Valley", containedInPlace: { "@type": "State", name: "Arizona" } },

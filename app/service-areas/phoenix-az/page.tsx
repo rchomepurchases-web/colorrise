@@ -62,14 +62,14 @@ export default function PhoenixPage() {
       heroAlt={heroAlt}
       crumbs={[{ name: "Home", href: "/" }, { name: "Service Areas", href: "/service-areas" }, { name: "Phoenix", href: path }]}
       jsonLd={jsonLd}
-      nearby={[{ name: "Arcadia", href: "/service-areas/arcadia-phoenix-az" }, { name: "Ahwatukee", href: "/service-areas/ahwatukee-az" }, { name: "Scottsdale", href: "/service-areas/scottsdale-az" }, { name: "Gilbert", href: "/service-areas/gilbert-az" }]}
+      nearby={[{ name: "Arcadia", href: "/service-areas/arcadia-phoenix-az" }, { name: "Ahwatukee", href: "/service-areas/ahwatukee-az" }, { name: "Scottsdale", href: "/service-areas/scottsdale-az" }, { name: "Mesa", href: "/service-areas/mesa-az" }]}
       faq={faq}
     >
       <p>Color Rise Coatings LLC is a licensed Arizona painting contractor (ROC #368973). We start with thorough surface prep, apply two finish coats on exterior repaints, and give you a clear written estimate before the work starts.</p>
       <p><a href="#service-estimate">Get a free estimate</a> or call <a href="tel:+16029627619">(602) 962-7619</a>.</p>
       <h2>Phoenix homes do not share one painting plan</h2>
       <p>Phoenix properties range from older block and stucco houses to newer master-planned communities and remodeled homes. Neighborhoods such as Arcadia, Biltmore, Ahwatukee, North Phoenix, Central Phoenix, and Desert Ridge can look very different from one street to the next. Substrate, previous coatings, access, and HOA rules all change the scope.</p>
-      <p>Two Phoenix neighborhoods already have their own pages: <Link href="/service-areas/arcadia-phoenix-az">Arcadia house painters</Link> and <Link href="/service-areas/ahwatukee-az">Ahwatukee house painters</Link>. This page covers Phoenix painting more broadly, including homes outside those two areas.</p>
+      <p>Two Phoenix neighborhoods already have their own pages: <Link href="/service-areas/arcadia-phoenix-az">Arcadia house painters</Link> and <Link href="/service-areas/ahwatukee-az">Ahwatukee house painters</Link>. This page covers Phoenix painting more broadly, including homes outside those two areas. East of Phoenix, <Link href="/service-areas/mesa-az">house painters in Mesa</Link> covers Mesa block walls, stucco, and East Valley neighborhoods.</p>
       <h2>Sun, dust, and monsoon weather on Phoenix exteriors</h2>
       <p>Phoenix exteriors commonly show UV fading, chalking, stucco cracking, failed sealants, and wear on fascia, trim, doors, gates, and block walls. Intense sun and heat speed that wear. Dust and monsoon storms add another layer: dirty walls, stressed sealants, and surfaces that need a real inspection before anyone talks about color.</p>
       <p>We document the condition first and build preparation around the actual surfaces. Depending on the home, the written scope can include cleaning, scraping, sanding, crack patching, caulking, masking, and priming bare or repaired spots. After that prep, every exterior repaint gets two finish coats. See our <Link href="/services/exterior-painting">exterior painting page</Link> for the full process.</p>
@@ -80,7 +80,7 @@ export default function PhoenixPage() {
       <p>Phoenix projects are not only exterior repaints. We also offer <Link href="/services/interior-painting">interior painting</Link> and <Link href="/services/cabinet-refinishing">cabinet refinishing</Link>. Garage floors can be included through <Link href="/services/epoxy-floor-coatings">garage floor coatings</Link>, and offices or small business spaces are covered on our <Link href="/services/commercial-painting">commercial painting</Link> page.</p>
       <h2>Licensed, with a clear paper trail</h2>
       <p>Arizona ROC #368973. Licensed, bonded and insured.</p>
-      <p>Nearby, we also serve <Link href="/service-areas/scottsdale-az">Scottsdale</Link>, <Link href="/service-areas/tempe-az">Tempe</Link>, and East Valley communities such as <Link href="/service-areas/gilbert-az">Gilbert</Link>. You can also browse <Link href="/service-areas">all service areas</Link>.</p>
+      <p>Nearby, we also serve <Link href="/service-areas/scottsdale-az">Scottsdale</Link>, <Link href="/service-areas/tempe-az">Tempe</Link>, <Link href="/service-areas/mesa-az">Mesa</Link>, and East Valley communities such as <Link href="/service-areas/gilbert-az">Gilbert</Link>. You can also browse <Link href="/service-areas">all service areas</Link>.</p>
       <h2>Ready for a Phoenix estimate?</h2>
       <p><a href="#service-estimate">Request your free estimate</a> or call <a href="tel:+16029627619">(602) 962-7619</a>. Tell us about the house, the colors you are considering, and any HOA requirements, and we will send a written estimate.</p>
     </CityArticle>
