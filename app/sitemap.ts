@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteUrl } from "./seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-12-11");
+  const lastModified = new Date("2026-12-21");
   const servicePages = ["interior-painting", "exterior-painting", "cabinet-refinishing", "epoxy-floor-coatings", "commercial-painting"];
   const serviceAreaPages = [
     "phoenix-az",

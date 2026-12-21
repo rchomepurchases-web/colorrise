@@ -63,7 +63,7 @@ export default function ServicePage({ service }: { service: ServiceContent }) {
 
       <TrustStrip includeWarranty />
 
-      <section className="service-benefits section"><div><p className="eyebrow">Built around your property</p><h2>A better finish starts<br />before the <em>first coat.</em></h2>{service.localNote && <p>{service.localNote}</p>}</div><div className="benefit-grid">{service.benefits.map((benefit, index) => <article key={benefit.title}><span>0{index + 1}</span><h3>{benefit.title}</h3><p>{benefit.text}</p></article>)}</div></section>
+      <section className="service-benefits section"><div><p className="eyebrow">Built around your property</p><h2>A better finish starts<br />before the <em>first coat.</em></h2>{service.localNote && <p>{service.localNote}</p>}{service.slug === "interior-painting" && <p>Interior painting is available across the metro, including <Link href="/service-areas/phoenix-az">Phoenix</Link> and East Valley cities such as <Link href="/service-areas/gilbert-az">Gilbert</Link>. Those pages cover local HOA notes, stucco and sun exposure, and how a written estimate is put together.</p>}</div><div className="benefit-grid">{service.benefits.map((benefit, index) => <article key={benefit.title}><span>0{index + 1}</span><h3>{benefit.title}</h3><p>{benefit.text}</p></article>)}</div></section>
 
       <section className="service-process section"><p className="eyebrow light">Our process</p><h2>Clear steps. <em>Careful execution.</em></h2><ol>{service.process.map((step, index) => <li key={step.title}><span>0{index + 1}</span><div><h3>{step.title}</h3><p>{step.text}</p></div></li>)}</ol></section>
 
