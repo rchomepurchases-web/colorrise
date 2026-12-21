@@ -13,6 +13,7 @@ export type ServiceContent = {
   shortName: string;
   eyebrow: string;
   description: string;
+  metaDescription: string;
   image: string;
   imageAlt: string;
   benefits: { title: string; text: string }[];
@@ -26,10 +27,10 @@ export function serviceMetadata(service: ServiceContent): Metadata {
   const title = `${service.name} in Phoenix, AZ`;
   return {
     title,
-    description: service.description,
+    description: service.metaDescription,
     alternates: { canonical: `/services/${service.slug}` },
-    openGraph: { type: "website", url: `/services/${service.slug}`, title, description: service.description, images: [{ url: service.image, alt: service.imageAlt }] },
-    twitter: { card: "summary_large_image", title, description: service.description, images: [service.image] },
+    openGraph: { type: "website", url: `/services/${service.slug}`, title, description: service.metaDescription, images: [{ url: service.image, alt: service.imageAlt }] },
+    twitter: { card: "summary_large_image", title, description: service.metaDescription, images: [service.image] },
   };
 }
 
@@ -63,7 +64,7 @@ export default function ServicePage({ service }: { service: ServiceContent }) {
 
       <TrustStrip includeWarranty />
 
-      <section className="service-benefits section"><div><p className="eyebrow">Built around your property</p><h2>A better finish starts<br />before the <em>first coat.</em></h2>{service.localNote && <p>{service.localNote}</p>}{service.slug === "interior-painting" && <p>Interior painting is available across the metro, including <Link href="/service-areas/phoenix-az">Phoenix</Link> and East Valley cities such as <Link href="/service-areas/gilbert-az">Gilbert</Link>. Those pages cover local HOA notes, stucco and sun exposure, and how a written estimate is put together.</p>}</div><div className="benefit-grid">{service.benefits.map((benefit, index) => <article key={benefit.title}><span>0{index + 1}</span><h3>{benefit.title}</h3><p>{benefit.text}</p></article>)}</div></section>
+      <section className="service-benefits section"><div><p className="eyebrow">Built around your property</p><h2>A better finish starts<br />before the <em>first coat.</em></h2>{service.localNote && <p>{service.localNote}</p>}<p>Painting is available across the metro, including <Link href="/service-areas/phoenix-az">Phoenix</Link>, the <Link href="/service-areas/arcadia-phoenix-az">Arcadia</Link> neighborhood, East Valley cities such as <Link href="/service-areas/gilbert-az">Gilbert</Link> and <Link href="/service-areas/mesa-az">Mesa</Link>, plus <Link href="/service-areas/scottsdale-az">Scottsdale</Link>, <Link href="/service-areas/tempe-az">Tempe</Link>, and <Link href="/service-areas/chandler-az">Chandler</Link>. Those pages cover local housing, HOA notes, stucco and sun exposure, and how a written estimate is put together.</p></div><div className="benefit-grid">{service.benefits.map((benefit, index) => <article key={benefit.title}><span>0{index + 1}</span><h3>{benefit.title}</h3><p>{benefit.text}</p></article>)}</div></section>
 
       <section className="service-process section"><p className="eyebrow light">Our process</p><h2>Clear steps. <em>Careful execution.</em></h2><ol>{service.process.map((step, index) => <li key={step.title}><span>0{index + 1}</span><div><h3>{step.title}</h3><p>{step.text}</p></div></li>)}</ol></section>
 
