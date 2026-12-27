@@ -22,6 +22,7 @@ export const coverageCities: CoverageCity[] = [
 export const footerServices = [
   { label: "Interior painting", href: "/services/interior-painting" },
   { label: "Exterior painting", href: "/services/exterior-painting" },
+  { label: "Stucco & fascia repair", href: "/stucco-fascia-repair" },
   { label: "Cabinet refinishing", href: "/services/cabinet-refinishing" },
   { label: "Garage floor coatings", href: "/services/epoxy-floor-coatings" },
   { label: "Commercial painting", href: "/services/commercial-painting" },
@@ -30,22 +31,33 @@ export const footerServices = [
 const serviceLabels: Record<string, string> = {
   "interior-painting": "Interior painting",
   "exterior-painting": "Exterior painting",
+  "stucco-fascia-repair": "Stucco & fascia repair",
   "cabinet-refinishing": "Cabinet refinishing",
   "epoxy-floor-coatings": "Garage floor coatings",
   "commercial-painting": "Commercial painting",
 };
 
+const serviceHrefs: Record<string, string> = {
+  "interior-painting": "/services/interior-painting",
+  "exterior-painting": "/services/exterior-painting",
+  "stucco-fascia-repair": "/stucco-fascia-repair",
+  "cabinet-refinishing": "/services/cabinet-refinishing",
+  "epoxy-floor-coatings": "/services/epoxy-floor-coatings",
+  "commercial-painting": "/services/commercial-painting",
+};
+
 export const relatedServiceOrder: Record<string, string[]> = {
-  "exterior-painting": ["interior-painting", "cabinet-refinishing", "epoxy-floor-coatings", "commercial-painting"],
-  "interior-painting": ["exterior-painting", "cabinet-refinishing", "epoxy-floor-coatings", "commercial-painting"],
-  "cabinet-refinishing": ["interior-painting", "exterior-painting", "epoxy-floor-coatings", "commercial-painting"],
-  "epoxy-floor-coatings": ["exterior-painting", "interior-painting", "cabinet-refinishing", "commercial-painting"],
-  "commercial-painting": ["interior-painting", "exterior-painting", "epoxy-floor-coatings", "cabinet-refinishing"],
+  "exterior-painting": ["stucco-fascia-repair", "interior-painting", "cabinet-refinishing", "epoxy-floor-coatings", "commercial-painting"],
+  "stucco-fascia-repair": ["exterior-painting", "interior-painting", "cabinet-refinishing", "epoxy-floor-coatings", "commercial-painting"],
+  "interior-painting": ["exterior-painting", "stucco-fascia-repair", "cabinet-refinishing", "epoxy-floor-coatings", "commercial-painting"],
+  "cabinet-refinishing": ["interior-painting", "exterior-painting", "stucco-fascia-repair", "epoxy-floor-coatings", "commercial-painting"],
+  "epoxy-floor-coatings": ["exterior-painting", "stucco-fascia-repair", "interior-painting", "cabinet-refinishing", "commercial-painting"],
+  "commercial-painting": ["interior-painting", "exterior-painting", "stucco-fascia-repair", "epoxy-floor-coatings", "cabinet-refinishing"],
 };
 
 export function relatedServices(slug: string) {
   return (relatedServiceOrder[slug] ?? []).map((item) => ({
-    href: `/services/${item}`,
+    href: serviceHrefs[item] ?? `/services/${item}`,
     label: serviceLabels[item] ?? item,
   }));
 }
@@ -81,6 +93,7 @@ export function nearbyAreas(slug: string) {
 export const cityServices = [
   { href: "/services/interior-painting", label: "Interior painting", text: "Walls, ceilings, trim, doors, and living spaces." },
   { href: "/services/exterior-painting", label: "Exterior painting", text: "Stucco, trim, doors, and block walls. Two finish coats on repaints." },
+  { href: "/stucco-fascia-repair", label: "Stucco & fascia repair", text: "In-house stucco crack, pop-out, and fascia repair before exterior coating." },
   { href: "/services/cabinet-refinishing", label: "Cabinet refinishing", text: "Kitchen cabinets and built-ins." },
   { href: "/services/epoxy-floor-coatings", label: "Garage floor coatings", text: "Epoxy and concrete floor coatings." },
   { href: "/services/commercial-painting", label: "Commercial painting", text: "Offices and small business spaces, planned around the property." },

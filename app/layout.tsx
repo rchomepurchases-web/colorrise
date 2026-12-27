@@ -26,6 +26,8 @@ export const metadata: Metadata = {
     "Phoenix painters",
     "interior painting",
     "exterior painting",
+    "stucco repair",
+    "fascia repair",
     "cabinet refinishing",
     "epoxy floor coatings",
   ],

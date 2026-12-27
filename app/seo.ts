@@ -20,6 +20,7 @@ export const googleProfileUrl = "https://g.page/r/CT0jUs_x-g-CEAE";
 const offerNames = [
   "Interior Painting",
   "Exterior Painting",
+  "Stucco & Fascia Repair",
   "Cabinet Refinishing",
   "Epoxy Floor Coatings",
   "Commercial Painting",
