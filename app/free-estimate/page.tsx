@@ -32,6 +32,7 @@ export const metadata: Metadata = {
 const services = [
   ["/services/interior-painting", "Interior painting", "Walls, ceilings, trim, doors and accent walls."],
   ["/services/exterior-painting", "Exterior painting", "Stucco, siding, trim, doors and block walls. Two finish coats on repaints."],
+  ["/stucco-fascia-repair", "Stucco & fascia repair", "In-house stucco crack, pop-out, and fascia repair before exterior coating."],
   ["/services/cabinet-refinishing", "Cabinet refinishing", "Kitchen cabinets and built-ins."],
   ["/services/epoxy-floor-coatings", "Garage floor coatings", "Epoxy and concrete floor coatings."],
   ["/services/commercial-painting", "Commercial painting", "Offices and small business spaces, planned around your property."],
